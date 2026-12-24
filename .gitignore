@@ -1,0 +1,22 @@
+# Yerel model klasörleri (Modeller Hugging Face üzerinden çekiliyor)
+models_diamond/
+models_delivery/
+models_insurance/
+*.joblib
+*.keras
+*.h5
+
+# Jupyter Notebook geçici kayıtları
+.ipynb_checkpoints/
+
+# Python önbellek ve sanal ortam dosyaları
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Gizli ortam değişkenleri ve işletim sistemi dosyaları
+.env
+.DS_Store
+Thumbs.db
